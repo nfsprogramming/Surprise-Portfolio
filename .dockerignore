@@ -1,0 +1,36 @@
+# Git & VCS
+.git/
+.gitignore
+
+# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+
+# Build & Deploy Output
+dist/
+build/
+out/
+.vercel/
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & OS Artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docs & Hosting-Specific Configs
+README.md
+LICENSE
+vercel.json
+docker-compose.yml
+Dockerfile
+.dockerignore
